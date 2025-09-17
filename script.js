@@ -48,7 +48,13 @@ Task:
 1) Make an object used as a "map" (key → value), e.g., course codes → titles.
 2) Iterate over it with for...in and display each key and value.
 */
-
+const courseMap = {
+    "ICS104": "Introduction to Programming",
+    "MATH201": "Calculus III",
+}
+for (let courseCode in courseMap) {
+    console.log(courseCode + " → " + courseMap[courseCode]);
+}
 // =========================================
 // TODO-3: STRING OBJECT — charAt() & length
 // =========================================
