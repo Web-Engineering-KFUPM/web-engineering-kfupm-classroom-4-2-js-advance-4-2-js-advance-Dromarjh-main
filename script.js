@@ -90,7 +90,11 @@ Task:
 2) Use spread syntax with Math.min(...) and Math.max(...) to find extremes.
 3) Display both values.
 */
-
+let numbers = [34, 7, 23, 32, 5, 62, 32, 78, 1, 90];
+let minNumber = Math.min(...numbers);
+let maxNumber = Math.max(...numbers);
+console.log("Minimum number:", minNumber);
+console.log("Maximum number:", maxNumber);
 // ===================================================================
 // TODO-6: EXCEPTIONS — try/catch/finally with EMPTY ARRAY edge case
 // ===================================================================
