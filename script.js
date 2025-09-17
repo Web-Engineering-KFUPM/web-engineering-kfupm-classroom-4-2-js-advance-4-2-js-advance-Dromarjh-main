@@ -63,7 +63,9 @@ Task:
 1) Create a String object or plain string.
 2) Use .charAt(index) and .length to output characters and size.
 */
-
+let newString="people";
+console.log("String:", newString.length);
+console.log("Character at index 2:", newString.charAt(2));
 // ===================================
 // TODO-4: DATE — day, month, and year
 // ===================================
