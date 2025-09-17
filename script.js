@@ -35,9 +35,10 @@ const student = {
             console.log("Invalid GPA. Please enter a value between 0.0 and 4.0.");
                 }       }
 }
-console.log("Full Name:", student.fullName);
+let student1 = Object.create(student);
+console.log("Full Name:", student1.fullName);
 student.updateGpa(3.8);
-console.log("Updated GPA:", student.gpa);
+console.log("Updated GPA:", student1.gpa);
 student.updateGpa(4.5); // Invalid GPA
 
 // ====================================
@@ -75,7 +76,11 @@ Task:
 2) Find and display the current day of month, month (0–11), and year.
 //    (Hint: getDate(), getMonth(), getFullYear() )
 */
-
+let currentDate = new Date();
+let day = currentDate.getDate();
+let month = currentDate.getMonth();
+let year = currentDate.getFullYear();
+console.log("Current Date:", day + "/" + (month + 1) + "/" + year);
 // ============================================================
 // TODO-5: ARRAY + SPREAD — find MIN and MAX from 10 numbers
 // ============================================================
