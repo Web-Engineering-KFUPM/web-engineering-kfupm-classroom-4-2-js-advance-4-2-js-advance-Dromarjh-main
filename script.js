@@ -35,11 +35,11 @@ const student = {
             console.log("Invalid GPA. Please enter a value between 0.0 and 4.0.");
                 }       }
 }
-let student1 = Object.create(student);
-console.log("Full Name:", student1.fullName);
-student.updateGpa(3.8);
-console.log("Updated GPA:", student1.gpa);
-student.updateGpa(4.5); // Invalid GPA
+
+console.log("Full Name:", student.fullName);
+student.updateGpa=3.9;
+console.log("Updated GPA:", student.gpa);
+student.updateGpa=4.5; // Invalid GPA
 
 // ====================================
 // TODO-2: OBJECT AS MAP + for...in LOOP
@@ -105,7 +105,20 @@ Task:
 3) Handle the error using try { ... } catch (e) { ... } finally { ... } and log messages
    in each block so you can see the flow of control.
 */
+function firstItem(arr) {
+  if (!Array.isArray(arr) || arr.length === 0) {
+    throw new Error("Array must be non-empty.");
+  }
+  return arr[0];
+}
 
+try {
+  const x = firstItem([]);   // This will throw
+} catch (e) {
+  // Handle or log the error here
+} finally {
+  // This block always runs
+}
 // ===================================================================================
 // TODO-7: REGEX + forEach — find words containing 'ab' and log matches from the list
 // ===================================================================================
@@ -117,5 +130,13 @@ Given: const words = ["ban", "babble", "make", "flab"];
 3) For matches, log "<word> matches!".
 4) Display the words that matches the pattern.
 */
+const words = ["cat", "rabbit", "dragon", "caterpillar"];
+const re = /cat/;
+
+words.forEach(w => {
+  if (re.test(w)) {
+    console.log(`${w} matches!`);
+  }
+});
 
 // End of Advance JavaScript Lab — good luck!
