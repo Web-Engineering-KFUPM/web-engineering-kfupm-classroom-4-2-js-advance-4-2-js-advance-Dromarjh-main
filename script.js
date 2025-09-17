@@ -21,6 +21,24 @@ Task:
 3) Add a setter updateGpa(newGpa) or use a set accessor for gpa that validates 0.0–4.0.
 4) Create an instance/object and output its attributes using the getter(s).
 */
+const student = {
+    firstName: "Ibrahim",
+    lastName: "ALobaid",
+    gpa: 3.65,
+    get fullName() {
+         return this.firstName + " " + this.lastName;},
+   set updateGpa(newGpa) {
+         if (newGpa >= 0.0 && newGpa <= 4.0) {
+            this.gpa = newGpa;
+         }
+         else {
+            console.log("Invalid GPA. Please enter a value between 0.0 and 4.0.");
+                }       }
+}
+console.log("Full Name:", student.fullName);
+student.updateGpa(3.8);
+console.log("Updated GPA:", student.gpa);
+student.updateGpa(4.5); // Invalid GPA
 
 // ====================================
 // TODO-2: OBJECT AS MAP + for...in LOOP
